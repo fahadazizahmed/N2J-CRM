@@ -1,2 +1,3 @@
 temp_interactive_push.bat
-.env
+config.bat
+node_modules
